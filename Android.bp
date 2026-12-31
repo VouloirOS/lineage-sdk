@@ -48,7 +48,7 @@ android_app {
     export_package_resources: true,
 }
 
-// The LineageOS Platform Framework Library
+// The VouloirOS Platform Framework Library
 // ============================================================
 
 filegroup {

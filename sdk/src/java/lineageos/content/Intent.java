@@ -8,7 +8,7 @@ package lineageos.content;
 import android.Manifest;
 
 /**
- * LineageOS specific intent definition class.
+ * VouloirOS specific intent definition class.
  */
 public class Intent {
 
